@@ -1,0 +1,12 @@
+{
+  "Boss": "Training Dummy",
+  "Map": "Practice Hall",
+  "Start": "2026-01-01T12:00:00Z",
+  "Seconds": 30,
+  "Result": "Completed",
+  "MaxHp": 10000,
+  "Players": [
+    { "Name": "Cedar", "Class": "Knight", "Damage": 3750, "Hits": 18, "DamageTaken": 104, "Accuracy": "Estimated" },
+    { "Name": "Juniper", "Class": "Archer", "Damage": 6250, "Hits": 26, "DamageTaken": 29, "Accuracy": "Observed" }
+  ]
+}
